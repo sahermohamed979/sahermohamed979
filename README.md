@@ -79,6 +79,7 @@
   <li>🌐 <a href="https://sahermohamed979.github.io/DevFolio/">DevFolio</a> - My personal portfolio showcasing web projects and skills</li>
   <li>🍽️ <a href="https://sahermohamed979.github.io/Mealify/">Mealify</a> - Recipe web app using React & TailwindCSS</li>
   <li>📚 <a href="https://sahermohamed979.github.io/Daniels/">Daniels</a> - Frontend projects with interactive UI components</li>
+   <li>📚 <a href="https://social-app-eight-lake.vercel.app">Social</a> - A modern, full-featured social media web application built with React and Vite </li>
 </ul>
 
 <h3>📱 Mobile Apps</h3>
