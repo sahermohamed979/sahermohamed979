@@ -22,13 +22,13 @@ Local-first whiteboard with hand-drawn tools, live cursors, share links and a fu
 
 ### 🌹 Rose App — bilingual flowers & gifts storefront
 
-[![Rose App — bilingual Arabic/English flowers and gifts storefront](https://github.com/user-attachments/assets/0e9d68ee-b6b6-42e6-942d-557ca07d37e1)](https://github.com/sahermohamed979/Rose-App)
+[![Rose App — bilingual Arabic/English flowers and gifts storefront](https://github.com/user-attachments/assets/0e9d68ee-b6b6-42e6-942d-557ca07d37e1)](https://rose-app-gilt.vercel.app/en)
 
 Arabic/English storefront built with a small team: product browsing, cart, checkout, OTP sign-in, and an admin dashboard for orders, revenue and stock.
 
 `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `TanStack Query`
 
-[**Code**](https://github.com/sahermohamed979/Rose-App)
+[**Live storefront**](https://rose-app-gilt.vercel.app/en) · [**Code**](https://github.com/sahermohamed979/Rose-App)
 
 ### 📝 Exam App — exam & diploma management platform
 
