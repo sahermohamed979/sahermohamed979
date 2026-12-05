@@ -1,95 +1,63 @@
-<h1 align="left">Hey 👋, I'm Saher!</h1>
+# Saher Mohamed
 
-<p align="left">Frontend Developer building fast, bilingual web apps with React, Next.js and TypeScript 🚀</p>
+**Frontend Developer · React / Next.js / TypeScript · Cairo, Egypt**
 
----
+I build fast, bilingual web apps — Arabic/English with full RTL — from storefronts and dashboards to real-time tools.
 
-<h2 align="left">About Me</h2>
-
-<p align="left">
-✨ Constantly improving myself in React, Next.js and TypeScript<br>
-📚 Focused on mastering React, Next.js, and modern web technologies<br>
-🎯 Goals: Build high-quality apps & websites, contribute to open-source, and explore innovative UI/UX designs<br>
-🎲 Fun Fact: I write code fueled by coffee ☕💻
-</p>
-
-
-<div>
-  <img style="width: 100%" src="https://capsule-render.vercel.app/api?type=soft&height=2&section=header&reversal=false&fontSize=54&fontColor=FFFFFF&fontAlign=60&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=10&theme=cobalt" />
-</div>
-
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=saherbvcbc1vb.saherbvcbc1vb&" />
-</div>
-
-
-<h2 align="left">Tech Stack</h2>
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" height="40" alt="apple logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="40" alt="jquery logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" height="40" alt="xcode logo"  />
-</div>
+🟢 **Open to frontend roles** — full-time, remote or on-site in Cairo. Available immediately.
 
 ---
 
+## Featured projects
 
-<h2 align="left">Contact Me</h2>
+### ✏️ Sketchly — collaborative whiteboard
 
+[![Sketchly — collaborative whiteboard with hand-drawn tools and live cursors](https://github.com/user-attachments/assets/de1f5863-9d7e-4466-980b-27edc9fd4294)](https://sketchly-gamma.vercel.app)
 
-  <a href="https://www.linkedin.com/in/sahermohamed979/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" />
-  </a>
+Local-first whiteboard with hand-drawn tools, live cursors, share links and a full Arabic/English UI. 41 tests, green CI on every push.
 
+`Next.js 16` · `React 19` · `TypeScript` · `Supabase Realtime` · `Dexie` · `Vitest`
 
-  <a href="mailto:saher6151@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Email" />
-  </a>
-</div>
+[**Live demo**](https://sketchly-gamma.vercel.app) · [Code](https://github.com/sahermohamed979/white-board) · ![CI](https://github.com/sahermohamed979/white-board/actions/workflows/ci.yml/badge.svg)
+
+### 🌹 Rose App — bilingual flowers & gifts storefront
+
+[![Rose App — bilingual Arabic/English flowers and gifts storefront](https://github.com/user-attachments/assets/0e9d68ee-b6b6-42e6-942d-557ca07d37e1)](https://github.com/sahermohamed979/Rose-App)
+
+Arabic/English storefront built with a small team: product browsing, cart, checkout, OTP sign-in, and an admin dashboard for orders, revenue and stock.
+
+`Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `TanStack Query`
+
+[**Code**](https://github.com/sahermohamed979/Rose-App)
+
+### 📝 Exam App — exam & diploma management platform
+
+[![Exam App — exam and diploma management platform](https://github.com/user-attachments/assets/098954aa-bf32-4e2c-99ae-5730257d02f1)](https://exam-app-eight-delta.vercel.app)
+
+Admin and student workspaces with role-based access and exam delivery, from one codebase.
+
+`Next.js` · `React` · `TypeScript`
+
+[**Live demo**](https://exam-app-eight-delta.vercel.app) · [Code](https://github.com/sahermohamed979/Exam-App)
 
 ---
 
-<h2 align="left">Let's Connect!</h2>
+## More work
 
-<p align="left">
-I'm always open to discussing new projects, collaborations, or opportunities in web & mobile development. Let's build something amazing together! 🚀
-</p>
+- **[FreshCart](https://github.com/sahermohamed979/ecommerce)** — e-commerce front end: product browsing, cart, wishlist, checkout, JWT auth
+- **[Social App](https://github.com/sahermohamed979/Social-App)** — posts, comments, reactions, profiles, protected routes
+- **[Portfolio](https://www.saher-dev.online/)** — my site and the work behind it
+
+## Currently
+
+Going deeper on TypeScript, Next.js App Router rendering and testing (Vitest, React Testing Library, Playwright) — and building every UI in Arabic and English from the start.
+
+## Toolbox
+
+React · Next.js · TypeScript · Tailwind CSS · Redux Toolkit · Zustand · TanStack Query · REST APIs · Vitest · Git & GitHub Actions
+
+## Contact
+
+- **Email** — saher6151@gmail.com
+- **LinkedIn** — [in/sahermohamed979](https://www.linkedin.com/in/sahermohamed979/)
+- **Portfolio** — [saher-dev.online](https://www.saher-dev.online/)
