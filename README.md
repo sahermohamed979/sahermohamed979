@@ -1,13 +1,13 @@
 <h1 align="left">Hey 👋, I'm Saher!</h1>
 
-<p align="left">A passionate Frontend Developer & React Native Engineer, turning ideas into seamless web and mobile experiences 🚀</p>
+<p align="left">Frontend Developer building fast, bilingual web apps with React, Next.js and TypeScript 🚀</p>
 
 ---
 
 <h2 align="left">About Me</h2>
 
 <p align="left">
-✨ Constantly improving myself in Frontend & React Native development<br>
+✨ Constantly improving myself in React, Next.js and TypeScript<br>
 📚 Focused on mastering React, Next.js, and modern web technologies<br>
 🎯 Goals: Build high-quality apps & websites, contribute to open-source, and explore innovative UI/UX designs<br>
 🎲 Fun Fact: I write code fueled by coffee ☕💻
